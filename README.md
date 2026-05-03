@@ -10,6 +10,13 @@ My current direction is a calm operating layer for AI work: explicit access chan
 - AI Operating System: a private local-first scaffold for routing work through API, browser, local file, memory, and device channels.
 - Multi-agent design systems: experiments around small specialist agents, workflows, and human review surfaces.
 
+## Public Loop
+
+- [NanoClaw release](https://github.com/nicanatoly/nanoclaw/releases/tag/v0.1.0-public-readiness)
+- [Futures reconstruction discussion](https://github.com/nicanatoly/nanoclaw/discussions/9)
+- [Exhibition kit](https://github.com/nicanatoly/nanoclaw/blob/main/docs/EXHIBITION_KIT.md)
+- [First external docs PR](https://github.com/ITSpecialist111/ai_automation_suggester/pull/162)
+
 ## Working Principles
 
 - Local-first before cloud-first.
